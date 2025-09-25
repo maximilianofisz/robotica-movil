@@ -1,0 +1,74 @@
+abrir VcXsrv
+
+set-variable -name DISPLAY -value "host.docker.internal:0.0"
+
+docker run -it --rm --shm-size=256m -e DISPLAY=host.docker.internal:0.0 -v "C:\Users\Max\source\robotica-movil\taller5:/root/ros2_ws/src/robotica" --env QT_X11_NO_MITSHM=1 -it -d ros2_robotica
+
+docker exec -it mycontainer bash
+
+(En /root/ros2_ws)
+colcon build
+source ./ install / setup . bash
+
+
+ros2 node list
+ros2 node info /node_name
+
+ros2 topic list
+ros2 topic list -t
+
+
+------- Ej1--------
+(Iniciar simulacion)
+
+a)
+
+Podemos ver los siguientes topics nuevos:
+
+root@aa231e735e8c:~# ros2 topic info /cmd_vel
+Type: geometry_msgs/msg/Twist
+Publisher count: 0
+Subscription count: 1
+
+root@aa231e735e8c:~# ros2 topic info /odom
+Type: nav_msgs/msg/Odometry
+Publisher count: 1
+Subscription count: 0
+
+root@aa231e735e8c:~# ros2 topic info /vrep_time
+Type: std_msgs/msg/Float32
+Publisher count: 1
+Subscription count: 0
+
+Coppelia crea un nodo /sim_ros2_interface, lo inspeccionamos:
+root@aa231e735e8c:~# ros2 node info /sim_ros2_interface 
+/sim_ros2_interface
+  Subscribers:
+    /cmd_vel: geometry_msgs/msg/Twist
+    /parameter_events: rcl_interfaces/msg/ParameterEvent
+  Publishers:
+    /odom: nav_msgs/msg/Odometry
+    /parameter_events: rcl_interfaces/msg/ParameterEvent
+    /rosout: rcl_interfaces/msg/Log
+    /tf: tf2_msgs/msg/TFMessage
+    /vrep_time: std_msgs/msg/Float32
+  Service Servers:
+    /sim_ros2_interface/describe_parameters: rcl_interfaces/srv/DescribeParameters
+    /sim_ros2_interface/get_parameter_types: rcl_interfaces/srv/GetParameterTypes
+    /sim_ros2_interface/get_parameters: rcl_interfaces/srv/GetParameters
+    /sim_ros2_interface/list_parameters: rcl_interfaces/srv/ListParameters
+    /sim_ros2_interface/set_parameters: rcl_interfaces/srv/SetParameters
+    /sim_ros2_interface/set_parameters_atomically: rcl_interfaces/srv/SetParametersAtomically
+  Service Clients:
+    /sim_ros2_interface/describe_parameters: rcl_interfaces/srv/DescribeParameters
+    /sim_ros2_interface/get_parameter_types: rcl_interfaces/srv/GetParameterTypes
+    /sim_ros2_interface/get_parameters: rcl_interfaces/srv/GetParameters
+    /sim_ros2_interface/list_parameters: rcl_interfaces/srv/ListParameters
+    /sim_ros2_interface/set_parameters: rcl_interfaces/srv/SetParameters
+    /sim_ros2_interface/set_parameters_atomically: rcl_interfaces/srv/SetParametersAtomically
+  Action Servers:
+
+  Action Clients:
+
+b)
+ros2 topic pub -r 10 cmd_vel geometry_msgs/msg/Twist "{ linear : { x : 1.0 , y : 0.0 , z : 0.0}, angular : { x : 0.0 , y : 0.0 , z : 0.0}} "
