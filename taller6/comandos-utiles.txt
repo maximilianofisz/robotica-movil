@@ -1,0 +1,22 @@
+abrir VcXsrv
+
+set-variable -name DISPLAY -value "host.docker.internal:0.0"
+
+docker run -it --rm --shm-size=256m -e DISPLAY=host.docker.internal:0.0 -v "C:\Users\Max\source\robotica-movil\taller6:/root/ros2_ws/src/robotica" --env QT_X11_NO_MITSHM=1 -it -d ros2_robotica
+
+docker exec -it mycontainer bash
+
+(En /root/ros2_ws)
+colcon build
+source ./ install / setup . bash
+
+
+ros2 node list
+ros2 node info /node_name
+
+ros2 topic list
+ros2 topic list -t
+
+
+
+------- Ej1--------
