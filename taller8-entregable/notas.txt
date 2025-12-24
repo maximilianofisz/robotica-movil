@@ -1,0 +1,41 @@
+Ejercicio 1:
+¿Que sucede cuando el robot se acerca al objetivo? En caso de haber algun conflicto, proponer
+alguna estrategia para solucionarlo?
+	- Cuando el robot se acerca al objetivo pasan dos cosas: el robot no sabe cuando "terminar" la trayectoria,
+	asi que le creamos un threshold para decidir finalizar. Ademas, las constantes "de fabrica" causan overshoting 
+	así que debemos tunearlas un poco.
+Probar distintos valores de Kρ, Kαy Kβ¿C ́omo modifican el comportamiento estos par ́ametros?
+¿Qu ́e afectan cada uno de ellos?
+	- Como rho es la distancia al goal, su constante define cuanto crece o decrece la velocidad lineal segun
+	la distancia al goal. Si lo aumentamos mucho el robot ira muy rapido pero al excedernos habra mucho overshooting
+	al no tener suficiente tiempo para orientarnos
+	- alpha es el angulo hacia la posicion del goal, aumentar su constante aumenta la velocidad angular y la agresividad con la que giramos
+	hacia el goal
+	- beta es el angulo entre el vector que une al robot y al goal y la orientacion goal, esta constante define cuan
+	agresivamente corregimos la orientacion para alcanzar la del goal.
+	
+Ejercicio 2:
+Configurar al nodo de control en modo Time Based y definir una trayectoria con un requerimiento
+temporal “exigente” en el archivo .launch.py (por defecto ya viene una configurada).
+Utilizar los par ́ametros Kρ, Kαy Kβque mejor resultado dieron en el ejercicio anterior.
+a) ¿El m ́etodo de control es capaz de seguir la trayectoria a la perfecci ́on? Si no lo logra, ¿por
+qu ́e creen que sucede esto?
+	- Inicialmente, con la trayectoria y tiempo default (20s), con mis constantes, se sigue la trayectoria
+	pero se queda corto.
+	- Podemos jugar un poco con las constantes, aumentanto k-rho para tener mas velocidad lineal y acercarnos en los
+	tramos rectos pero nos alejamos de la trayectoria ideal porque tenemos que abrirnos más en las curvas.
+	- En mi caso, el robot es un poco lento para la trayectoria, como los objetivos se definen
+	por tiempo y las poses asociadas no saben donde esta mi robot, se trazan trayectorias extrañas
+	entre el robot y el siguiente waypoint
+
+Ejercicio 3:
+Explicar detalladamente el metodo propuesto. ¿Que ventajas presenta en comparacion a la
+seleccion basada en la restriccion temporal?
+	- En este metodo recibimos la trayectoria como una seria de poses (waypoints) y nosotros vamos eligiendo
+	algunos de estos segun el algoritmo de pursuit e intentamos llegar a ellos.
+	- Las constantes del ejercicio anterior funcionaron muy bien para este metodo.
+	- Este metodo es mucho mejor porque estamos efectivamente usando la pose del robot para calcular
+	el siguiente movimiento (closed loop) osea teniendo en cuenta los errores involucrados: esto nos da trayectorias mas suaves y "precisas"
+	
+	
+	

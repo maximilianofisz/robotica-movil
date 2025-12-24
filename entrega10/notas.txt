@@ -1,0 +1,11 @@
+EJERCICIO 1
+
+b) Evaluar mediante una simulaci´on en CoppeliaSim el sistema de localizaci´on obtenido, comparando la pose estimada con la real (ground-truth) en RViz2.
+	- No estoy seguro JA!
+
+c) ¿Qu´e pasa con la covarianza? ¿Crece, decrece o se mantiene oscilando?
+	- La covarianza crece permanentemente durante la simulacion, entiendo que esto es así ya que
+	en ningun momento estamos procesando la informacion del sensado y solo acumulamos incertidumbre
+
+d) ¿Qu´e sucede si se cambia la fricci´on del piso? ¿Qu´e tan buena es la estimaci´on obtenida?
+	- Disminuyendo la friccion del piso a 1/10 parecia que base_link se parecia mas a base_link_gt

@@ -1,0 +1,28 @@
+Ejercicio 1
+	- Primero corremos el nodo con 0 segundos de calibracion a ver que vemos
+		- Sin mover el robot, las velocidad con bias y sin bias son iguales incluso cuando el robot esta quieto
+		ese el bias del sensor:
+		[imu_calibrator-1] [INFO] [1762101116.807540283] [imu_calibrator]: Bias: vel_x: 0.283717 , vel_y: 0.303207 , vel_z: 0.260747
+		[imu_calibrator-1] [INFO] [1762101116.807591511] [imu_calibrator]: Sin Bias: vel_x: 0.283717 , vel_y: 0.303207 , vel_z: 0.260747
+		[imu_calibrator-1] [INFO] [1762101116.837151898] [imu_calibrator]: Bias: vel_x: 0.274494 , vel_y: 0.286328 , vel_z: 0.264031
+		[imu_calibrator-1] [INFO] [1762101116.837253002] [imu_calibrator]: Sin Bias: vel_x: 0.274494 , vel_y: 0.286328 , vel_z: 0.264031
+		
+	- Ahora corremos primero 5 segundos de calibracion:
+		- Ahora las velocidades son casi 0, ya no esta el bias del sensor. Me imagino que nunca vamos a tener resultados perfectos porque por más que integremos,
+		el siguiente valor de medicion del imu es aleatorio y nuestro bias acumulado nunca podra predecir "el error de medicion que esta por venir"
+		[imu_calibrator-1] [INFO] [1762102190.586513772] [imu_calibrator]: Bias: vel_x: 0.259253 , vel_y: 0.272322 , vel_z: 0.281913
+		[imu_calibrator-1] [INFO] [1762102190.586586037] [imu_calibrator]: Sin Bias: vel_x: -0.018069 , vel_y: -0.004745 , vel_z: 0.005721
+		[imu_calibrator-1] [INFO] [1762102190.614976571] [imu_calibrator]: Bias: vel_x: 0.272506 , vel_y: 0.281738 , vel_z: 0.254919
+		[imu_calibrator-1] [INFO] [1762102190.615026004] [imu_calibrator]: Sin Bias: vel_x: -0.004815 , vel_y: 0.004671 , vel_z: -0.021273
+
+	a)  ¿Que sucede si se integran las mediciones sin calibrar la IMU?
+			- Si no calibramos la IMU, estariamos integrando valores con bias. Dejando al robot quieto
+			un rato largo veriamos como la orientacion estimada gira por el pequeño bias que se va acumulando
+	b)   ¿Al calibrar la IMU, el problema que observamos desaparece por completo?
+			- No, por lo mencionado más arriba, aunque si tuviera que apostar se "compensa", viendo las distintas vel_zs sin bias todas oscilan alrededor
+			de cero.
+			
+	
+ros2 topic pub /robot/cmd_vel geometry_msgs/msg/Twist
+"{linear: { x : 0.0 , y : 0.0 , z : 0.0} ,
+angular : { x : 0.0 , y : 0.0 , z : -0.1}}"

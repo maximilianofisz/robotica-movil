@@ -1,0 +1,707 @@
+<?xml version="1.0"?>
+<robot name="Pioneer_p3dx">
+    <link name="base_link_gt">
+        <inertial>
+            <origin rpy="3.141531 3.144460 3.086206" xyz="-0.036820 -0.004995 0.138650" />
+            <inertia iyy="1.9390720129013" iyz="2.9803723463435e-16" izz="2.0906035900116" ixz="6.7551167532783e-30" ixx="1.9199999570847" ixy="1.3291859387186e-44" />
+            <mass value="16.0" />
+        </inertial>
+        <collision name="Pioneer_p3dx">
+            <origin xyz="-0.169608 0.098481 0.121426" rpy="-3.139271 3.143237 2.140479" />
+            <geometry>
+                <box size="0.050035 0.055540 0.120014" />
+            </geometry>
+        </collision>
+        <collision name="Pioneer_p3dx">
+            <origin xyz="0.125039 -0.078308 0.207235" rpy="1.572286 3.144408 2.562316" />
+            <geometry>
+                <box size="0.055000 0.055000 0.050100" />
+            </geometry>
+        </collision>
+        <collision name="Pioneer_p3dx">
+            <origin xyz="0.096047 -0.112556 0.207111" rpy="1.573158 3.143724 2.213249" />
+            <geometry>
+                <box size="0.055000 0.055000 0.050100" />
+            </geometry>
+        </collision>
+        <collision name="Pioneer_p3dx">
+            <origin xyz="-0.183477 -0.095427 0.206427" rpy="1.573315 3.139577 0.816944" />
+            <geometry>
+                <box size="0.055000 0.055000 0.050100" />
+            </geometry>
+        </collision>
+        <collision name="Pioneer_p3dx">
+            <origin xyz="-0.210213 -0.059720 0.206343" rpy="1.572518 3.138837 0.468500" />
+            <geometry>
+                <box size="0.055000 0.055000 0.050100" />
+            </geometry>
+        </collision>
+        <collision name="Pioneer_p3dx">
+            <origin xyz="-0.223151 -0.016999 0.206297" rpy="1.571495 3.138441 0.119918" />
+            <geometry>
+                <box size="0.055000 0.055000 0.050100" />
+            </geometry>
+        </collision>
+        <collision name="Pioneer_p3dx">
+            <origin xyz="-0.220681 0.027540 0.206294" rpy="1.571214 3.144775 2.910896" />
+            <geometry>
+                <box size="0.055000 0.055000 0.050100" />
+            </geometry>
+        </collision>
+        <collision name="Pioneer_p3dx">
+            <origin xyz="-0.203100 0.068569 0.206335" rpy="1.572286 3.144403 2.562319" />
+            <geometry>
+                <box size="0.055000 0.055000 0.050100" />
+            </geometry>
+        </collision>
+        <collision name="Pioneer_p3dx">
+            <origin xyz="-0.172564 0.101137 0.206415" rpy="1.573186 3.143712 2.214568" />
+            <geometry>
+                <box size="0.055000 0.055000 0.050100" />
+            </geometry>
+        </collision>
+        <collision name="Pioneer_p3dx">
+            <origin xyz="0.108817 0.087886 0.207153" rpy="3.138922 3.143225 -2.179095" />
+            <geometry>
+                <box size="0.055000 0.055000 0.050100" />
+            </geometry>
+        </collision>
+        <collision name="Pioneer_p3dx">
+            <origin xyz="0.131605 0.056530 0.207218" rpy="1.569564 3.144456 -2.747466" />
+            <geometry>
+                <box size="0.055000 0.055000 0.050100" />
+            </geometry>
+        </collision>
+        <collision name="Pioneer_p3dx">
+            <origin xyz="0.145082 0.007312 0.207275" rpy="1.571128 3.138916 0.118132" />
+            <geometry>
+                <box size="0.055000 0.055000 0.050100" />
+            </geometry>
+        </collision>
+        <collision name="Pioneer_p3dx">
+            <origin xyz="0.142593 -0.037337 0.207282" rpy="-1.570524 3.144289 2.913124" />
+            <geometry>
+                <box size="0.055000 0.055000 0.050100" />
+            </geometry>
+        </collision>
+        <collision name="Pioneer_p3dx">
+            <origin xyz="-0.039020 -0.004844 0.206781" rpy="-1.551617 4.709175 -0.074566" />
+            <geometry>
+                <box size="0.050128 0.271710 0.274352" />
+            </geometry>
+        </collision>
+        <collision name="Pioneer_p3dx">
+            <origin xyz="-0.291458 0.009117 0.054718" rpy="-1.570795 3.138770 -0.055388" />
+            <geometry>
+                <box size="0.008461 0.030006 0.100002" />
+            </geometry>
+        </collision>
+        <collision name="Pioneer_p3dx">
+            <origin xyz="-0.193440 -0.167796 0.055033" rpy="-1.573285 3.142799 -2.089826" />
+            <geometry>
+                <box size="0.008461 0.030008 0.111805" />
+            </geometry>
+        </collision>
+        <collision name="Pioneer_p3dx">
+            <origin xyz="-0.267522 -0.090184 0.054807" rpy="1.572376 3.139197 0.485032" />
+            <geometry>
+                <box size="0.008459 0.030008 0.116621" />
+            </geometry>
+        </collision>
+        <collision name="Pioneer_p3dx">
+            <origin xyz="-0.256690 0.105162 0.054795" rpy="1.572017 3.144048 2.545782" />
+            <geometry>
+                <box size="0.008465 0.030021 0.116624" />
+            </geometry>
+        </collision>
+        <collision name="Pioneer_p3dx">
+            <origin xyz="-0.174483 0.174109 0.055012" rpy="1.568039 3.140275 -1.162530" />
+            <geometry>
+                <box size="0.008464 0.030028 0.111812" />
+            </geometry>
+        </collision>
+        <collision name="Pioneer_p3dx">
+            <origin xyz="0.149217 0.154910 0.055931" rpy="1.573042 3.139917 0.871910" />
+            <geometry>
+                <box size="0.009465 0.030004 0.112502" />
+            </geometry>
+        </collision>
+        <collision name="Pioneer_p3dx">
+            <origin xyz="0.205749 0.072592 0.056107" rpy="1.569806 3.144225 -2.843992" />
+            <geometry>
+                <box size="0.009243 0.030005 0.101244" />
+            </geometry>
+        </collision>
+        <collision name="Pioneer_p3dx">
+            <origin xyz="0.217905 -0.019124 0.056162" rpy="1.570797 3.144426 3.086207" />
+            <geometry>
+                <box size="0.009243 0.030006 0.090002" />
+            </geometry>
+        </collision>
+        <collision name="Pioneer_p3dx">
+            <origin xyz="0.195685 -0.108934 0.056119" rpy="1.570068 3.138917 -0.408377" />
+            <geometry>
+                <box size="0.009243 0.030020 0.101248" />
+            </geometry>
+        </collision>
+        <collision name="Pioneer_p3dx">
+            <origin xyz="0.130399 -0.184497 0.055952" rpy="-1.568577 3.143342 2.158909" />
+            <geometry>
+                <box size="0.009465 0.030001 0.112500" />
+            </geometry>
+        </collision>
+        <collision name="Pioneer_p3dx">
+            <origin xyz="-0.180245 -0.093174 0.121444" rpy="-3.139207 3.139764 0.890333" />
+            <geometry>
+                <box size="0.050034 0.055540 0.120014" />
+            </geometry>
+        </collision>
+        <collision name="Pioneer_p3dx">
+            <origin xyz="0.097507 -0.099903 0.122344" rpy="3.139421 3.139583 -0.840729" />
+            <geometry>
+                <box size="0.050005 0.077807 0.120005" />
+            </geometry>
+        </collision>
+        <collision name="Pioneer_p3dx">
+            <origin xyz="0.107182 0.074468 0.122334" rpy="3.139214 3.143472 -2.411151" />
+            <geometry>
+                <box size="0.050042 0.077823 0.120005" />
+            </geometry>
+        </collision>
+        <collision name="Pioneer_p3dx">
+            <origin xyz="0.119995 -0.013682 0.122400" rpy="-1.570861 3.144372 3.085862" />
+            <geometry>
+                <box size="0.055040 0.120001 0.155001" />
+            </geometry>
+        </collision>
+        <collision name="Pioneer_p3dx">
+            <origin xyz="-0.189515 0.003469 0.121392" rpy="1.570832 3.138381 -0.055387" />
+            <geometry>
+                <box size="0.045038 0.120005 0.200003" />
+            </geometry>
+        </collision>
+        <collision name="Pioneer_p3dx">
+            <origin xyz="-0.037260 -0.004972 0.121882" rpy="-1.551625 4.709176 -0.074558" />
+            <geometry>
+                <box size="0.120000 0.260059 0.265000" />
+            </geometry>
+        </collision>
+        <collision name="Pioneer_p3dx">
+            <origin xyz="0.001827 -0.007133 0.234494" rpy="-1.549277 4.709521 -0.076906" />
+            <geometry>
+                <box size="0.005006 0.155000 0.380000" />
+            </geometry>
+        </collision>
+        <collision name="Pioneer_p3dx">
+            <origin xyz="-0.197311 0.098453 0.233908" rpy="-2.126007 4.709521 -0.077879" />
+            <geometry>
+                <box size="0.005000 0.068200 0.121300" />
+            </geometry>
+        </collision>
+        <collision name="Pioneer_p3dx">
+            <origin xyz="-0.230336 0.005740 0.233834" rpy="-1.549277 4.709521 -0.076906" />
+            <geometry>
+                <box size="0.005000 0.068200 0.121300" />
+            </geometry>
+        </collision>
+        <collision name="Pioneer_p3dx">
+            <origin xyz="-0.207762 -0.090047 0.233920" rpy="-0.971157 4.709518 -0.077322" />
+            <geometry>
+                <box size="0.005000 0.068200 0.121300" />
+            </geometry>
+        </collision>
+        <collision name="Pioneer_p3dx">
+            <origin xyz="-0.071488 0.161184 0.234254" rpy="0.806903 4.709521 -0.076891" />
+            <geometry>
+                <box size="0.005000 0.030000 0.045000" />
+            </geometry>
+        </collision>
+        <collision name="Pioneer_p3dx">
+            <origin xyz="-0.089645 -0.166313 0.234274" rpy="2.377731 4.709521 -0.076923" />
+            <geometry>
+                <box size="0.005000 0.030000 0.045000" />
+            </geometry>
+        </collision>
+        <collision name="Pioneer_p3dx">
+            <origin xyz="0.077203 -0.119477 0.234741" rpy="-2.322458 4.709521 -0.076906" />
+            <geometry>
+                <box size="0.005000 0.110000 0.121300" />
+            </geometry>
+        </collision>
+        <collision name="Pioneer_p3dx">
+            <origin xyz="0.117746 -0.074653 0.234847" rpy="-1.940231 4.709521 -0.076906" />
+            <geometry>
+                <box size="0.005000 0.110000 0.045000" />
+            </geometry>
+        </collision>
+        <collision name="Pioneer_p3dx">
+            <origin xyz="0.130109 -0.014245 0.234869" rpy="-1.549277 4.709521 -0.076906" />
+            <geometry>
+                <box size="0.005000 0.110000 0.121300" />
+            </geometry>
+        </collision>
+        <collision name="Pioneer_p3dx">
+            <origin xyz="0.124500 0.047159 0.234840" rpy="-1.158323 4.709521 -0.076906" />
+            <geometry>
+                <box size="0.005000 0.110000 0.045000" />
+            </geometry>
+        </collision>
+        <collision name="Pioneer_p3dx">
+            <origin xyz="0.089160 0.096191 0.234728" rpy="-0.776030 4.709521 -0.076972" />
+            <geometry>
+                <box size="0.005000 0.110000 0.121300" />
+            </geometry>
+        </collision>
+        <collision name="Pioneer_p3dx">
+            <origin xyz="-0.128023 0.000067 0.234125" rpy="-1.549277 4.709521 -0.076906" />
+            <geometry>
+                <box size="0.005001 0.140000 0.330000" />
+            </geometry>
+        </collision>
+        <visual name="Pioneer_p3dx_visible">
+            <origin xyz="-0.036848 -0.004994 0.138660" rpy="3.141531 3.144460 3.086206" />
+            <geometry>
+                <mesh filename="file:///root/ros2_ws/src/robotica/urdf_files/pio_Pioneer_p3dx_visible_vis_1.dae" />
+            </geometry>
+            <material name="Pioneer_p3dx_visible_material">
+                <color rgba="0.937647 0.297647 0.310447 1.0" />
+            </material>
+        </visual>
+        <visual name="Pioneer_p3dx_visible">
+            <origin xyz="-0.036848 -0.004994 0.138660" rpy="3.141531 3.144460 3.086206" />
+            <geometry>
+                <mesh filename="file:///root/ros2_ws/src/robotica/urdf_files/pio_Pioneer_p3dx_visible_vis_2.dae" />
+            </geometry>
+            <material name="Pioneer_p3dx_visible_material">
+                <color rgba="0.394118 0.394118 0.394118 1.0" />
+            </material>
+        </visual>
+        <visual name="Pioneer_p3dx_visible">
+            <origin xyz="-0.036848 -0.004994 0.138660" rpy="3.141531 3.144460 3.086206" />
+            <geometry>
+                <mesh filename="file:///root/ros2_ws/src/robotica/urdf_files/pio_Pioneer_p3dx_visible_vis_3.dae" />
+            </geometry>
+            <material name="Pioneer_p3dx_visible_material">
+                <color rgba="0.394118 0.394118 0.394118 1.0" />
+            </material>
+        </visual>
+        <visual name="Pioneer_p3dx_visible">
+            <origin xyz="-0.036848 -0.004994 0.138660" rpy="3.141531 3.144460 3.086206" />
+            <geometry>
+                <mesh filename="file:///root/ros2_ws/src/robotica/urdf_files/pio_Pioneer_p3dx_visible_vis_4.dae" />
+            </geometry>
+            <material name="Pioneer_p3dx_visible_material">
+                <color rgba="1.000000 0.836592 0.556463 1.0" />
+            </material>
+        </visual>
+        <visual name="Pioneer_p3dx_visible">
+            <origin xyz="-0.036848 -0.004994 0.138660" rpy="3.141531 3.144460 3.086206" />
+            <geometry>
+                <mesh filename="file:///root/ros2_ws/src/robotica/urdf_files/pio_Pioneer_p3dx_visible_vis_5.dae" />
+            </geometry>
+            <material name="Pioneer_p3dx_visible_material">
+                <color rgba="0.147059 0.147059 0.147059 1.0" />
+            </material>
+        </visual>
+        <visual name="Pioneer_p3dx_visible">
+            <origin xyz="-0.036848 -0.004994 0.138660" rpy="3.141531 3.144460 3.086206" />
+            <geometry>
+                <mesh filename="file:///root/ros2_ws/src/robotica/urdf_files/pio_Pioneer_p3dx_visible_vis_6.dae" />
+            </geometry>
+            <material name="Pioneer_p3dx_visible_material">
+                <color rgba="1.000000 0.836592 0.556463 1.0" />
+            </material>
+        </visual>
+        <visual name="Pioneer_p3dx_visible">
+            <origin xyz="-0.036848 -0.004994 0.138660" rpy="3.141531 3.144460 3.086206" />
+            <geometry>
+                <mesh filename="file:///root/ros2_ws/src/robotica/urdf_files/pio_Pioneer_p3dx_visible_vis_7.dae" />
+            </geometry>
+            <material name="Pioneer_p3dx_visible_material">
+                <color rgba="0.147059 0.147059 0.147059 1.0" />
+            </material>
+        </visual>
+        <visual name="Pioneer_p3dx_visible">
+            <origin xyz="-0.036848 -0.004994 0.138660" rpy="3.141531 3.144460 3.086206" />
+            <geometry>
+                <mesh filename="file:///root/ros2_ws/src/robotica/urdf_files/pio_Pioneer_p3dx_visible_vis_8.dae" />
+            </geometry>
+            <material name="Pioneer_p3dx_visible_material">
+                <color rgba="1.000000 0.836592 0.556463 1.0" />
+            </material>
+        </visual>
+        <visual name="Pioneer_p3dx_visible">
+            <origin xyz="-0.036848 -0.004994 0.138660" rpy="3.141531 3.144460 3.086206" />
+            <geometry>
+                <mesh filename="file:///root/ros2_ws/src/robotica/urdf_files/pio_Pioneer_p3dx_visible_vis_9.dae" />
+            </geometry>
+            <material name="Pioneer_p3dx_visible_material">
+                <color rgba="0.147059 0.147059 0.147059 1.0" />
+            </material>
+        </visual>
+        <visual name="Pioneer_p3dx_visible">
+            <origin xyz="-0.036848 -0.004994 0.138660" rpy="3.141531 3.144460 3.086206" />
+            <geometry>
+                <mesh filename="file:///root/ros2_ws/src/robotica/urdf_files/pio_Pioneer_p3dx_visible_vis_10.dae" />
+            </geometry>
+            <material name="Pioneer_p3dx_visible_material">
+                <color rgba="1.000000 0.836592 0.556463 1.0" />
+            </material>
+        </visual>
+        <visual name="Pioneer_p3dx_visible">
+            <origin xyz="-0.036848 -0.004994 0.138660" rpy="3.141531 3.144460 3.086206" />
+            <geometry>
+                <mesh filename="file:///root/ros2_ws/src/robotica/urdf_files/pio_Pioneer_p3dx_visible_vis_11.dae" />
+            </geometry>
+            <material name="Pioneer_p3dx_visible_material">
+                <color rgba="0.147059 0.147059 0.147059 1.0" />
+            </material>
+        </visual>
+        <visual name="Pioneer_p3dx_visible">
+            <origin xyz="-0.036848 -0.004994 0.138660" rpy="3.141531 3.144460 3.086206" />
+            <geometry>
+                <mesh filename="file:///root/ros2_ws/src/robotica/urdf_files/pio_Pioneer_p3dx_visible_vis_12.dae" />
+            </geometry>
+            <material name="Pioneer_p3dx_visible_material">
+                <color rgba="1.000000 0.836592 0.556463 1.0" />
+            </material>
+        </visual>
+        <visual name="Pioneer_p3dx_visible">
+            <origin xyz="-0.036848 -0.004994 0.138660" rpy="3.141531 3.144460 3.086206" />
+            <geometry>
+                <mesh filename="file:///root/ros2_ws/src/robotica/urdf_files/pio_Pioneer_p3dx_visible_vis_13.dae" />
+            </geometry>
+            <material name="Pioneer_p3dx_visible_material">
+                <color rgba="0.147059 0.147059 0.147059 1.0" />
+            </material>
+        </visual>
+        <visual name="Pioneer_p3dx_visible">
+            <origin xyz="-0.036848 -0.004994 0.138660" rpy="3.141531 3.144460 3.086206" />
+            <geometry>
+                <mesh filename="file:///root/ros2_ws/src/robotica/urdf_files/pio_Pioneer_p3dx_visible_vis_14.dae" />
+            </geometry>
+            <material name="Pioneer_p3dx_visible_material">
+                <color rgba="1.000000 0.836592 0.556463 1.0" />
+            </material>
+        </visual>
+        <visual name="Pioneer_p3dx_visible">
+            <origin xyz="-0.036848 -0.004994 0.138660" rpy="3.141531 3.144460 3.086206" />
+            <geometry>
+                <mesh filename="file:///root/ros2_ws/src/robotica/urdf_files/pio_Pioneer_p3dx_visible_vis_15.dae" />
+            </geometry>
+            <material name="Pioneer_p3dx_visible_material">
+                <color rgba="0.147059 0.147059 0.147059 1.0" />
+            </material>
+        </visual>
+        <visual name="Pioneer_p3dx_visible">
+            <origin xyz="-0.036848 -0.004994 0.138660" rpy="3.141531 3.144460 3.086206" />
+            <geometry>
+                <mesh filename="file:///root/ros2_ws/src/robotica/urdf_files/pio_Pioneer_p3dx_visible_vis_16.dae" />
+            </geometry>
+            <material name="Pioneer_p3dx_visible_material">
+                <color rgba="1.000000 0.836592 0.556463 1.0" />
+            </material>
+        </visual>
+        <visual name="Pioneer_p3dx_visible">
+            <origin xyz="-0.036848 -0.004994 0.138660" rpy="3.141531 3.144460 3.086206" />
+            <geometry>
+                <mesh filename="file:///root/ros2_ws/src/robotica/urdf_files/pio_Pioneer_p3dx_visible_vis_17.dae" />
+            </geometry>
+            <material name="Pioneer_p3dx_visible_material">
+                <color rgba="0.147059 0.147059 0.147059 1.0" />
+            </material>
+        </visual>
+        <visual name="Pioneer_p3dx_visible">
+            <origin xyz="-0.036848 -0.004994 0.138660" rpy="3.141531 3.144460 3.086206" />
+            <geometry>
+                <mesh filename="file:///root/ros2_ws/src/robotica/urdf_files/pio_Pioneer_p3dx_visible_vis_18.dae" />
+            </geometry>
+            <material name="Pioneer_p3dx_visible_material">
+                <color rgba="1.000000 0.836592 0.556463 1.0" />
+            </material>
+        </visual>
+        <visual name="Pioneer_p3dx_visible">
+            <origin xyz="-0.036848 -0.004994 0.138660" rpy="3.141531 3.144460 3.086206" />
+            <geometry>
+                <mesh filename="file:///root/ros2_ws/src/robotica/urdf_files/pio_Pioneer_p3dx_visible_vis_19.dae" />
+            </geometry>
+            <material name="Pioneer_p3dx_visible_material">
+                <color rgba="0.147059 0.147059 0.147059 1.0" />
+            </material>
+        </visual>
+        <visual name="Pioneer_p3dx_visible">
+            <origin xyz="-0.036848 -0.004994 0.138660" rpy="3.141531 3.144460 3.086206" />
+            <geometry>
+                <mesh filename="file:///root/ros2_ws/src/robotica/urdf_files/pio_Pioneer_p3dx_visible_vis_20.dae" />
+            </geometry>
+            <material name="Pioneer_p3dx_visible_material">
+                <color rgba="1.000000 0.836592 0.556463 1.0" />
+            </material>
+        </visual>
+        <visual name="Pioneer_p3dx_visible">
+            <origin xyz="-0.036848 -0.004994 0.138660" rpy="3.141531 3.144460 3.086206" />
+            <geometry>
+                <mesh filename="file:///root/ros2_ws/src/robotica/urdf_files/pio_Pioneer_p3dx_visible_vis_21.dae" />
+            </geometry>
+            <material name="Pioneer_p3dx_visible_material">
+                <color rgba="0.147059 0.147059 0.147059 1.0" />
+            </material>
+        </visual>
+        <visual name="Pioneer_p3dx_visible">
+            <origin xyz="-0.036848 -0.004994 0.138660" rpy="3.141531 3.144460 3.086206" />
+            <geometry>
+                <mesh filename="file:///root/ros2_ws/src/robotica/urdf_files/pio_Pioneer_p3dx_visible_vis_22.dae" />
+            </geometry>
+            <material name="Pioneer_p3dx_visible_material">
+                <color rgba="1.000000 0.836592 0.556463 1.0" />
+            </material>
+        </visual>
+        <visual name="Pioneer_p3dx_visible">
+            <origin xyz="-0.036848 -0.004994 0.138660" rpy="3.141531 3.144460 3.086206" />
+            <geometry>
+                <mesh filename="file:///root/ros2_ws/src/robotica/urdf_files/pio_Pioneer_p3dx_visible_vis_23.dae" />
+            </geometry>
+            <material name="Pioneer_p3dx_visible_material">
+                <color rgba="0.147059 0.147059 0.147059 1.0" />
+            </material>
+        </visual>
+        <visual name="Pioneer_p3dx_visible">
+            <origin xyz="-0.036848 -0.004994 0.138660" rpy="3.141531 3.144460 3.086206" />
+            <geometry>
+                <mesh filename="file:///root/ros2_ws/src/robotica/urdf_files/pio_Pioneer_p3dx_visible_vis_24.dae" />
+            </geometry>
+            <material name="Pioneer_p3dx_visible_material">
+                <color rgba="1.000000 0.836592 0.556463 1.0" />
+            </material>
+        </visual>
+        <visual name="Pioneer_p3dx_visible">
+            <origin xyz="-0.036848 -0.004994 0.138660" rpy="3.141531 3.144460 3.086206" />
+            <geometry>
+                <mesh filename="file:///root/ros2_ws/src/robotica/urdf_files/pio_Pioneer_p3dx_visible_vis_25.dae" />
+            </geometry>
+            <material name="Pioneer_p3dx_visible_material">
+                <color rgba="0.147059 0.147059 0.147059 1.0" />
+            </material>
+        </visual>
+        <visual name="Pioneer_p3dx_visible">
+            <origin xyz="-0.036848 -0.004994 0.138660" rpy="3.141531 3.144460 3.086206" />
+            <geometry>
+                <mesh filename="file:///root/ros2_ws/src/robotica/urdf_files/pio_Pioneer_p3dx_visible_vis_26.dae" />
+            </geometry>
+            <material name="Pioneer_p3dx_visible_material">
+                <color rgba="1.000000 0.836592 0.556463 1.0" />
+            </material>
+        </visual>
+        <visual name="Pioneer_p3dx_visible">
+            <origin xyz="-0.036848 -0.004994 0.138660" rpy="3.141531 3.144460 3.086206" />
+            <geometry>
+                <mesh filename="file:///root/ros2_ws/src/robotica/urdf_files/pio_Pioneer_p3dx_visible_vis_27.dae" />
+            </geometry>
+            <material name="Pioneer_p3dx_visible_material">
+                <color rgba="0.147059 0.147059 0.147059 1.0" />
+            </material>
+        </visual>
+        <visual name="Pioneer_p3dx_visible">
+            <origin xyz="-0.036848 -0.004994 0.138660" rpy="3.141531 3.144460 3.086206" />
+            <geometry>
+                <mesh filename="file:///root/ros2_ws/src/robotica/urdf_files/pio_Pioneer_p3dx_visible_vis_28.dae" />
+            </geometry>
+            <material name="Pioneer_p3dx_visible_material">
+                <color rgba="1.000000 0.836592 0.556463 1.0" />
+            </material>
+        </visual>
+        <visual name="Pioneer_p3dx_visible">
+            <origin xyz="-0.036848 -0.004994 0.138660" rpy="3.141531 3.144460 3.086206" />
+            <geometry>
+                <mesh filename="file:///root/ros2_ws/src/robotica/urdf_files/pio_Pioneer_p3dx_visible_vis_29.dae" />
+            </geometry>
+            <material name="Pioneer_p3dx_visible_material">
+                <color rgba="0.147059 0.147059 0.147059 1.0" />
+            </material>
+        </visual>
+        <visual name="Pioneer_p3dx_visible">
+            <origin xyz="-0.036848 -0.004994 0.138660" rpy="3.141531 3.144460 3.086206" />
+            <geometry>
+                <mesh filename="file:///root/ros2_ws/src/robotica/urdf_files/pio_Pioneer_p3dx_visible_vis_30.dae" />
+            </geometry>
+            <material name="Pioneer_p3dx_visible_material">
+                <color rgba="1.000000 0.836592 0.556463 1.0" />
+            </material>
+        </visual>
+        <visual name="Pioneer_p3dx_visible">
+            <origin xyz="-0.036848 -0.004994 0.138660" rpy="3.141531 3.144460 3.086206" />
+            <geometry>
+                <mesh filename="file:///root/ros2_ws/src/robotica/urdf_files/pio_Pioneer_p3dx_visible_vis_31.dae" />
+            </geometry>
+            <material name="Pioneer_p3dx_visible_material">
+                <color rgba="0.147059 0.147059 0.147059 1.0" />
+            </material>
+        </visual>
+        <visual name="Pioneer_p3dx_visible">
+            <origin xyz="-0.036848 -0.004994 0.138660" rpy="3.141531 3.144460 3.086206" />
+            <geometry>
+                <mesh filename="file:///root/ros2_ws/src/robotica/urdf_files/pio_Pioneer_p3dx_visible_vis_32.dae" />
+            </geometry>
+            <material name="Pioneer_p3dx_visible_material">
+                <color rgba="1.000000 0.836592 0.556463 1.0" />
+            </material>
+        </visual>
+        <visual name="Pioneer_p3dx_visible">
+            <origin xyz="-0.036848 -0.004994 0.138660" rpy="3.141531 3.144460 3.086206" />
+            <geometry>
+                <mesh filename="file:///root/ros2_ws/src/robotica/urdf_files/pio_Pioneer_p3dx_visible_vis_33.dae" />
+            </geometry>
+            <material name="Pioneer_p3dx_visible_material">
+                <color rgba="0.147059 0.147059 0.147059 1.0" />
+            </material>
+        </visual>
+        <visual name="Pioneer_p3dx_visible">
+            <origin xyz="-0.036848 -0.004994 0.138660" rpy="3.141531 3.144460 3.086206" />
+            <geometry>
+                <mesh filename="file:///root/ros2_ws/src/robotica/urdf_files/pio_Pioneer_p3dx_visible_vis_34.dae" />
+            </geometry>
+            <material name="Pioneer_p3dx_visible_material">
+                <color rgba="1.000000 0.836592 0.556463 1.0" />
+            </material>
+        </visual>
+        <visual name="Pioneer_p3dx_visible">
+            <origin xyz="-0.036848 -0.004994 0.138660" rpy="3.141531 3.144460 3.086206" />
+            <geometry>
+                <mesh filename="file:///root/ros2_ws/src/robotica/urdf_files/pio_Pioneer_p3dx_visible_vis_35.dae" />
+            </geometry>
+            <material name="Pioneer_p3dx_visible_material">
+                <color rgba="0.147059 0.147059 0.147059 1.0" />
+            </material>
+        </visual>
+    </link>
+    <joint type="continuous" name="Pioneer_p3dx_rightMotor">
+        <axis xyz="0 0 1" />
+        <parent link="base_link_gt" />
+        <child link="Pioneer_p3dx_rightWheel" />
+        <origin xyz="-0.001417 -0.172715 0.097513" rpy="1.570735 3.144806 3.086206" />
+    </joint>
+    <link name="Pioneer_p3dx_rightWheel">
+        <inertial>
+            <origin rpy="3.141592 3.141593 -3.141593" xyz="0.000000 -0.000000 -0.000000" />
+            <inertia iyy="0.029999999329448" iyz="0.0" izz="0.059999998658895" ixz="0.0" ixx="0.029999999329448" ixy="0.0" />
+            <mass value="1.5" />
+        </inertial>
+        <collision name="Pioneer_p3dx_rightWheel">
+            <origin xyz="0.000000 -0.000000 -0.000000" rpy="3.141592 3.141593 -3.141593" />
+            <geometry>
+                <cylinder length="0.050000000745058" radius="0.097499996423721" />
+            </geometry>
+        </collision>
+        <visual name="Pioneer_p3dx_rightWheel_visible">
+            <origin xyz="0.000000 -0.000000 -0.000000" rpy="-1.570797 3.141592 -3.141247" />
+            <geometry>
+                <mesh filename="file:///root/ros2_ws/src/robotica/urdf_files/pio_Pioneer_p3dx_rightWheel_visible_vis_1.dae" />
+            </geometry>
+            <material name="Pioneer_p3dx_rightWheel_visible_material">
+                <color rgba="0.279651 0.279173 0.279173 1.0" />
+            </material>
+        </visual>
+        <visual name="Pioneer_p3dx_rightWheel_visible">
+            <origin xyz="0.000000 -0.000000 -0.000000" rpy="-1.570797 3.141592 -3.141247" />
+            <geometry>
+                <mesh filename="file:///root/ros2_ws/src/robotica/urdf_files/pio_Pioneer_p3dx_rightWheel_visible_vis_2.dae" />
+            </geometry>
+            <material name="Pioneer_p3dx_rightWheel_visible_material">
+                <color rgba="1.000000 0.836592 0.556463 1.0" />
+            </material>
+        </visual>
+    </link>
+    <joint type="continuous" name="Pioneer_p3dx_leftMotor">
+        <axis xyz="0 0 1" />
+        <parent link="base_link_gt" />
+        <child link="Pioneer_p3dx_leftWheel" />
+        <origin xyz="0.016902 0.157777 0.097516" rpy="1.570735 3.144805 3.086206" />
+    </joint>
+    <link name="Pioneer_p3dx_leftWheel">
+        <inertial>
+            <origin rpy="3.141592 3.141593 -3.141593" xyz="-0.000000 0.000000 0.000000" />
+            <inertia iyy="0.029999999329448" iyz="0.0" izz="0.059999998658895" ixz="0.0" ixx="0.029999999329448" ixy="0.0" />
+            <mass value="1.5" />
+        </inertial>
+        <collision name="Pioneer_p3dx_leftWheel">
+            <origin xyz="-0.000000 0.000000 0.000000" rpy="3.141592 3.141593 -3.141593" />
+            <geometry>
+                <cylinder length="0.050000000745058" radius="0.097499996423721" />
+            </geometry>
+        </collision>
+        <visual name="Pioneer_p3dx_leftWheel_visible">
+            <origin xyz="0.000000 -0.000000 0.000000" rpy="-1.570797 3.141593 -3.141247" />
+            <geometry>
+                <mesh filename="file:///root/ros2_ws/src/robotica/urdf_files/pio_Pioneer_p3dx_leftWheel_visible_vis_1.dae" />
+            </geometry>
+            <material name="Pioneer_p3dx_leftWheel_visible_material">
+                <color rgba="0.279651 0.279173 0.279173 1.0" />
+            </material>
+        </visual>
+        <visual name="Pioneer_p3dx_leftWheel_visible">
+            <origin xyz="0.000000 -0.000000 0.000000" rpy="-1.570797 3.141593 -3.141247" />
+            <geometry>
+                <mesh filename="file:///root/ros2_ws/src/robotica/urdf_files/pio_Pioneer_p3dx_leftWheel_visible_vis_2.dae" />
+            </geometry>
+            <material name="Pioneer_p3dx_leftWheel_visible_material">
+                <color rgba="1.000000 0.836592 0.556463 1.0" />
+            </material>
+        </visual>
+    </link>
+    <joint type="continuous" name="Pioneer_p3dx_caster_freeJoint1">
+        <axis xyz="0 0 1" />
+        <parent link="base_link_gt" />
+        <child link="Pioneer_p3dx_caster_link" />
+        <origin xyz="-0.185395 0.003237 0.060381" rpy="3.141531 3.144806 3.086206" />
+    </joint>
+    <link name="Pioneer_p3dx_caster_link">
+        <inertial>
+            <origin rpy="3.141593 3.141593 2.847039" xyz="0.000000 -0.000000 -0.000000" />
+            <inertia iyy="0.016000000759959" iyz="0.0" izz="0.019983999431133" ixz="0.0" ixx="0.016000000759959" ixy="0.0" />
+            <mass value="1.0" />
+        </inertial>
+        <collision name="Pioneer_p3dx_caster_link">
+            <origin xyz="0.000000 -0.000000 -0.000000" rpy="3.141593 3.141593 2.847039" />
+            <geometry>
+                <cylinder length="0.0029599245171994" radius="0.01767392642796" />
+            </geometry>
+        </collision>
+        <visual name="Pioneer_p3dx_caster_link_visible">
+            <origin xyz="0.007770 0.000000 -0.020349" rpy="-3.141593 3.141593 3.141593" />
+            <geometry>
+                <mesh filename="file:///root/ros2_ws/src/robotica/urdf_files/pio_Pioneer_p3dx_caster_link_visible_vis_1.dae" />
+            </geometry>
+            <material name="Pioneer_p3dx_caster_link_visible_material">
+                <color rgba="1.000000 1.000000 1.000000 1.0" />
+            </material>
+        </visual>
+    </link>
+    <joint type="continuous" name="Pioneer_p3dx_caster_freeJoint2">
+        <axis xyz="0 0 1" />
+        <parent link="Pioneer_p3dx_caster_link" />
+        <child link="Pioneer_p3dx_caster_wheel" />
+        <origin xyz="0.022199 0.000000 -0.031079" rpy="-1.570796 3.141593 3.141593" />
+    </joint>
+    <link name="Pioneer_p3dx_caster_wheel">
+        <inertial>
+            <origin rpy="-3.141593 3.141593 -3.141593" xyz="0.000000 0.000000 0.000000" />
+            <inertia iyy="0.0010191985638812" iyz="0.0" izz="0.0070088161155581" ixz="0.0" ixx="0.0010191985638812" ixy="0.0" />
+            <mass value="0.25" />
+        </inertial>
+        <collision name="Pioneer_p3dx_caster_wheel">
+            <origin xyz="0.000000 0.000000 0.000000" rpy="-3.141593 3.141593 -3.141593" />
+            <geometry>
+                <cylinder length="0.0051798284985125" radius="0.029599018394947" />
+            </geometry>
+        </collision>
+        <visual name="Pioneer_p3dx_caster_wheel_visible">
+            <origin xyz="0.000000 0.000000 0.000000" rpy="3.141593 3.141593 3.141593" />
+            <geometry>
+                <cylinder length="0.02071931399405" radius="0.029599018394947" />
+            </geometry>
+            <material name="Pioneer_p3dx_caster_wheel_visible_material">
+                <color rgba="0.305882 0.305882 0.305882 1.0" />
+            </material>
+        </visual>
+    </link>
+</robot>
